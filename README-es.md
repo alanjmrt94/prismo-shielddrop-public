@@ -2,7 +2,7 @@
 
 <small><a href="README.md">English</a></small>
 
-**Versión actual (AMO unlisted):** **v3.1.31**
+**Versión actual (AMO unlisted):** **v3.1.32**
 
 **Prismo ShieldDrop** es una extensión de navegador (Manifest V3) **privada e
 interna** para recuperar descargas bloqueadas por **Microsoft Defender for Cloud
@@ -25,7 +25,7 @@ Apps (MCAS)** en Microsoft 365 (SharePoint, OneDrive, Outlook en la web, Teams).
 ## Auto-actualización
 
 Firefox lee [`updates/updates.json`](updates/updates.json), que apunta al XPI
-firmado por Mozilla de la versión **v3.1.31** (`prismo@alajmrt94.com`).
+firmado por Mozilla de la versión **v3.1.32** (`prismo@alajmrt94.com`).
 
 ## Privacidad
 
